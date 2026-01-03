@@ -1,0 +1,84 @@
+.server-switcher {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.server-switcher__label {
+  font-weight: 600;
+  color: #fff;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.server-switcher__buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.server-switcher__button {
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid transparent;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+
+.server-switcher__button:hover:not(:disabled):not(.server-switcher__button--active) {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.server-switcher__button--active {
+  background: rgba(74, 144, 226, 0.3);
+  border-color: #4a90e2;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(74, 144, 226, 0.3);
+}
+
+.server-switcher__button--loading {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.server-switcher__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.server-switcher__check {
+  color: #4a90e2;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .server-switcher {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .server-switcher__buttons {
+    width: 100%;
+  }
+
+  .server-switcher__button {
+    flex: 1;
+    justify-content: center;
+  }
+}
+

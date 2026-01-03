@@ -1,0 +1,74 @@
+.search-page {
+    width: 100%;
+}
+
+.search-page__title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-xl);
+    color: var(--color-text-primary);
+}
+
+.search-page__search-bar {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.search-page__input {
+    flex: 1;
+    padding: var(--spacing-md);
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-text-primary);
+    font-size: 1rem;
+}
+
+.search-page__input:focus {
+    outline: none;
+    border-color: var(--color-accent);
+}
+
+.search-page__button {
+    padding: var(--spacing-md) var(--spacing-xl);
+    background: var(--color-accent);
+    border: none;
+    border-radius: var(--radius-md);
+    color: var(--color-text-primary);
+    font-size: 1rem; 
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--transition-base);
+}
+
+.search-page__button:hover {
+    background: var(--color-accent-hover);
+}
+
+.search-page__loading,
+.search-page__error,
+.search-page__no-results {
+    padding: var(--spacing-xl);
+    text-align: center;
+    color: var(--color-text-secondary);
+}
+
+.search-page__error {
+    background: var(--color-error);
+    color: var(--color-text-primary);
+    border-radius: var(--radius-md);
+}
+
+.search-page__results-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-text-primary);
+}
+
+.search-page__anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+}

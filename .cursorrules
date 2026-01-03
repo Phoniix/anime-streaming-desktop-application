@@ -1,0 +1,30 @@
+# Cursor Rules for Anime Streaming Desktop App
+
+## Project Structure Reference
+See PROJECT_STRUCTURE.md for complete directory structure and organization.
+
+## Architecture Principles
+- Feature-based organization in `src/app/features/`
+- Separation of concerns: UI (`src/app/`), Logic (`src/core/`)
+- Type safety: All code uses TypeScript
+- Modular design: Each feature is self-contained
+
+## Code Organization
+- Components: `src/app/components/`
+- Features: `src/app/features/[feature-name]/`
+- API Services: `src/core/api/services/`
+- State: `src/core/state/slices/`
+- Types: `src/core/types/` or co-located with `.types.ts` suffix
+- Utils: `src/core/utils/`
+
+## Import Conventions
+- Use path aliases: `@/`, `@app/`, `@core/`, `@components/`
+- Absolute imports preferred over relative imports
+
+## File Locations
+- React components: `src/app/components/` or `src/app/features/[feature]/components/`
+- API calls: `src/core/api/services/`
+- State management: `src/core/state/`
+- Electron main process: `electron/main/`
+- Types: `src/core/types/` or feature-specific `.types.ts` files
+

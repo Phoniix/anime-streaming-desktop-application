@@ -1,0 +1,27 @@
+.home-page {
+    width: 100%;
+}
+
+.home-page__section {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.home-page__section-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-text-primary);
+}
+
+.home-page__anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.home-page__error {
+    padding: var(--spacing-lg);
+    background: var(--color-error);
+    border-radius: var(--radius-md);
+    text-align: center;
+}

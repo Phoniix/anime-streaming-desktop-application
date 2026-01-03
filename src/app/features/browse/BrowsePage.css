@@ -1,0 +1,24 @@
+.browse-page {
+    width: 100%;
+}
+
+.browse-page__title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-xl);
+    color: var(--color-text-primary);
+}
+
+.browse-page__anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.browse-page__error {
+    padding: var(--spacing-lg);
+    background: var(--color-error);
+    color: var(--color-text-primary);
+    border-radius: var(--radius-md);
+    text-align: center;
+}
